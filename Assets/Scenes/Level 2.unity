@@ -3304,7 +3304,7 @@ ParticleSystem:
   m_PrefabAsset: {fileID: 0}
 --- !u!198 &3405146582985161604 stripped
 ParticleSystem:
-  m_CorrespondingSourceObject: {fileID: 5753387181187382779, guid: 45c5153f5e7e7064183e0bf86ace4a32, type: 3}
+  m_CorrespondingSourceObject: {fileID: 7329681825924434287, guid: 45c5153f5e7e7064183e0bf86ace4a32, type: 3}
   m_PrefabInstance: {fileID: 3405146582985161602}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &7286481840442065105
